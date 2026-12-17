@@ -1,0 +1,15 @@
+"","response_variable","terms","n","aic","r_squared","ML_smoothing_criterion"
+"1","BPc","s(Year, by = substrate, bs = ""tp"") + substrate + Depth + s(Site, bs = ""re"")",2216,51013.6850809402,0.622406103907432,25619.0538054467
+"2","BPc","s(Year, by = substrate, bs = ""tp"") + s(Year, bs = ""tp"") + substrate + Depth + s(Site, bs = ""re"")",2216,51009.4109000465,0.623021972484322,25617.0051160273
+"3","BPc","s(Year, by = substrate, bs = ""tp"") + s(Year, bs = ""tp"") + substrate + s(Site, bs = ""re"")",2216,51012.1566967318,0.622967073091234,25626.0360906316
+"4","BPc","s(Year, by = substrate, bs = ""tp"") + s(Year, bs = ""tp"") + Depth + s(Site, bs = ""re"")",2216,51007.2027429515,0.618405537972188,25621.9737002171
+"5","BPc","s(Year, by = substrate, bs = ""tp"") + s(Year, bs = ""tp"") + s(Site, bs = ""re"")",2216,51017.0623013348,0.61784367143256,25631.7076887328
+"6","BPc","s(Year, by = substrate, bs = ""tp"") + s(Site, bs = ""re"")",2216,50997.2818472085,0.617846168399272,25631.4311022217
+"7","BPc","s(Year, by = substrate, bs = ""tp"") + substrate + s(Site, bs = ""re"")",2216,50995.6553847376,0.619995349430478,25625.0841806999
+"8","BPc","s(Year, by = substrate, bs = ""tp"") + Depth + s(Site, bs = ""re"")",2216,51010.7965811627,0.618859658000123,25624.4249809062
+"9","BPc","s(Year, bs = ""tp"") + substrate + Depth + s(Site, bs = ""re"")",2216,51020.2201973906,0.607888084530349,25624.4026939431
+"10","BPc","s(Year, bs = ""tp"") + substrate + s(Site, bs = ""re"")",2216,51023.5318721156,0.607492249281107,25632.9740394767
+"11","BPc","s(Year, bs = ""tp"") + Depth + s(Site, bs = ""re"")",2216,51019.0563746154,0.606881633085075,25630.050956672
+"12","BPc","s(Year, bs = ""tp"") + s(Site, bs = ""re"")",2216,51023.9248025394,0.606179240214766,25639.6248191964
+"13","BPc","substrate + Depth + s(Site, bs = ""re"")",2216,51092.3843280529,0.58791147507515,25656.5118805975
+"14","BPc","1 + s(Site, bs = ""re"")",2216,51091.3845660821,0.584334029758006,25668.013262502
